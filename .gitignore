@@ -11,3 +11,6 @@ output/
 approval.json
 manifest.json
 metrics.csv
+
+/data/
+/.agents/skills/
